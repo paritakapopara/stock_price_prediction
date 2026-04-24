@@ -1,0 +1,3 @@
+Test 1: DOWN | Confidence: 99.93000030517578%
+Test 2: DOWN | Confidence: 97.22000122070312%
+Test 3: DOWN | Confidence: 99.9800033569336%
